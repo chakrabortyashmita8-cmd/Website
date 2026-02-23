@@ -1,0 +1,242 @@
+/* universal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* common class */
+.container{
+    max-width: 1460px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+section img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+img{
+    max-width: 100%;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    width: 110px;
+    display: block;
+}
+h1, .heading-1{
+    font-size: 72px;
+    font-weight: 500;
+    color: #fff;
+    margin: 0 0 10px;
+    line-height: 1.2;
+    max-width: 581px;
+    text-transform: capitalize;
+}
+h2, .heading-2{
+    font-size: 60px;
+    font-weight: 500;
+    color: #000;
+    margin: 0 0 30px;
+    line-height: 1.1;
+    max-width: 380px;
+    text-transform: capitalize;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    margin: 0 0 20px;
+    line-height: 1.2;
+    max-width: 597px;
+}
+span{
+    font-size: 16px;
+    font-weight: 400;
+    color: #000;
+    margin: 0 0 30px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+.cmn-gap{
+    padding: 100px 0;
+}
+/* navbar */
+.nav-links li a{
+    display: block;
+    text-transform: capitalize;
+    margin: 0 30px 0 0;
+    color: #000;
+}
+.cmn-btn{
+    display: inline-block;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: #000;
+    color: #fff;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 500;
+    border: 1px solid;
+}
+.cmn-btn:hover{
+    background-color: antiquewhite;
+    color: #000;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.nav-links{
+    display: flex;
+}
+ /* navbar */
+/* banner */
+.banner{
+    /* compulsory */
+    min-height: 100vh;
+    background: url(../img/banner.png);
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+}
+.banner-child{
+    width: 50%;
+}
+/* integration-child */
+.integration-child{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 30px;
+}
+.left, .right{
+    width: 50%;
+    padding: 0 30px;
+}
+.right{
+    display: flex;
+    align-items: center;
+}
+
+.right p{
+    max-width: 496px;
+    color: #000;
+    margin: 0 0 10px;
+}
+.integration-btn{
+    background-color: #000;
+    color: #fff;
+}
+/* integration child */
+/* about */
+.about{
+    min-height: 100vh;
+    background: url(../img/about\ 2.png);
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+}
+.about-child{
+    width: 50%;
+}
+.about-child h2{
+    color: #fff;
+}
+.about-child span{
+    color: #fff;
+}
+/* about */
+/* features */
+.features-child{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 15px;
+}
+.left, .right{
+    width: 50%;
+    padding: 0 15px;
+}
+.right{
+    display: flex;
+    align-items: center;
+}
+.features-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.features-grid li a{
+    color: #000;
+}
+/* features */
+/* footer */
+.footer-section{
+    padding: 80px 0;
+}
+.footer-top{
+   display: flex;
+   justify-content: space-between;
+}
+.footer-top div{
+    text-transform: capitalize;
+    font-size: 60px;
+    font-weight: 500;
+}
+.footer-top p{
+    color: #000;
+}
+.footer-sec-button{
+    text-align: right;
+}
+.footer-middle{
+    text-align: center;
+}
+.footer-links{
+    display: flex;
+    justify-content: center;
+    margin: 0 30px 0 0;
+}
+.footer-links li a{
+    margin: 0 0 0 20px;
+    color: #000;
+}
+ .social-icons li a{
+    margin: 0 0 0 10px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-bottom p{
+    color: #000;
+}
+.footer-bottom a{
+    color: #000;
+}
+.footer-middle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* footer */
